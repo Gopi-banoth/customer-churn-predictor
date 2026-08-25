@@ -6,6 +6,14 @@ The project combines **Machine Learning + Streamlit + Data Analytics** to provid
 
 ---
 
+## 🚀 Live Demo
+
+Try the deployed application:
+
+https://customer-churn-predictor-jdecwk3plakufdskycuvzh.streamlit.app/
+
+---
+
 ## 🚀 Features
 
 - 📊 Customer churn prediction
@@ -65,11 +73,18 @@ customer-churn-predictor/
 ├── notebooks/
 │
 ├── src/
+│   ├── eda.py
 │   └── model.py
+│
+├── screenshots/
+│   ├── prediction.png
+│   ├── model-performance.png
+│   └── analytics-dashboard.png
 │
 ├── app.py
 ├── app_backup.py
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -118,11 +133,11 @@ A Random Forest model was also trained for comparison.
 | Logistic Regression | 78.11% | 57.50% | 67.65% | 62.16% |
 | Random Forest | 78.68% | 62.09% | 50.80% | 55.88% |
 
-Logistic Regression was selected as the primary model because it achieved better recall and F1 performance at the selected threshold.
+Logistic Regression was selected as the primary model because it achieved better recall and F1 performance at the selected probability threshold.
 
 ---
 
-## 🎯 Threshold Optimization
+## 🎯 Probability Threshold Optimization
 
 Instead of simply using the default probability threshold of `0.50`, multiple thresholds were evaluated.
 
@@ -146,19 +161,19 @@ The threshold was selected based on the highest F1 score found during threshold 
 
 ## 🔄 Cross-Validation
 
-The Logistic Regression model was evaluated using 5-Fold Cross-Validation.
+The Logistic Regression model was evaluated using **5-Fold Cross-Validation**.
 
 ```text
 Mean F1 Score: 63.24%
 ```
 
-This provides an additional estimate of how consistently the model performs across different training/validation splits.
+This provides an additional estimate of how consistently the model performs across different training and validation splits.
 
 ---
 
 ## 🔍 Important Features
 
-Some of the strongest features identified by the Logistic Regression coefficients include:
+Some of the important features identified by the Logistic Regression coefficients include:
 
 - Tenure
 - Monthly Charges
@@ -170,7 +185,7 @@ Some of the strongest features identified by the Logistic Regression coefficient
 - Online Security
 - Tech Support
 
-These features help explain the factors associated with customer churn in the dataset.
+These features help explain factors associated with customer churn in the dataset.
 
 ---
 
@@ -178,7 +193,7 @@ These features help explain the factors associated with customer churn in the da
 
 The Streamlit application allows users to enter customer information such as:
 
-### Customer Information
+### 👤 Customer Information
 
 - Gender
 - Senior Citizen
@@ -187,7 +202,7 @@ The Streamlit application allows users to enter customer information such as:
 - Tenure
 - Phone Service
 
-### Internet & Services
+### 🌐 Internet & Services
 
 - Multiple Lines
 - Internet Service
@@ -198,7 +213,7 @@ The Streamlit application allows users to enter customer information such as:
 - Streaming TV
 - Streaming Movies
 
-### Billing Information
+### 💳 Billing Information
 
 - Contract
 - Paperless Billing
@@ -206,19 +221,23 @@ The Streamlit application allows users to enter customer information such as:
 - Monthly Charges
 - Total Charges
 
-The application then provides:
+The application provides:
 
 - Churn probability
 - Churn prediction
 - Risk level
 - Risk gauge
-- Explanation of important factors
+- Prediction explanation
+- Model performance
+- Model comparison
+- Cross-validation results
+- Customer analytics
 
 ---
 
 ## 📊 Analytics Dashboard
 
-The application also provides business-level analytics including:
+The application provides business-level analytics including:
 
 - Total customers
 - Churned customers
@@ -230,14 +249,32 @@ The application also provides business-level analytics including:
 - Churn by payment method
 - Churn by tenure
 
-### Key Dataset Insights
+### 💡 Key Dataset Insights
 
 - Overall churn rate: **26.58%**
 - Month-to-month customers show the highest contract-based churn rate.
 - Electronic-check customers show relatively high churn.
 - Fiber-optic customers show relatively high churn in this dataset.
 
-These insights can help businesses identify customer segments that may require retention strategies.
+These insights can help businesses identify customer segments that may require targeted retention strategies.
+
+---
+
+## 📸 Application Screenshots
+
+Screenshots of the deployed application can be added here.
+
+### 🔮 Churn Prediction
+
+![Churn Prediction](screenshots/prediction.png)
+
+### 📈 Model Performance
+
+![Model Performance](screenshots/model-performance.png)
+
+### 📊 Analytics Dashboard
+
+![Analytics Dashboard](screenshots/analytics-dashboard.png)
 
 ---
 
@@ -246,11 +283,11 @@ These insights can help businesses identify customer segments that may require r
 Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Gopi-banoth/customer-churn-predictor.git
 cd customer-churn-predictor
 ```
 
-Install dependencies:
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -288,14 +325,14 @@ models/churn_model.pkl
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- Seaborn
-- Joblib
-- Streamlit
+- **Python**
+- **Pandas**
+- **NumPy**
+- **Scikit-learn**
+- **Matplotlib**
+- **Seaborn**
+- **Joblib**
+- **Streamlit**
 
 ---
 
@@ -322,18 +359,18 @@ Possible future improvements include:
 - Customer segmentation
 - Real-time database integration
 - Authentication and user accounts
-- Cloud deployment
 - Automated model retraining
 - Model monitoring
 - REST API integration
+- Improved deployment infrastructure
 
 ---
 
-## 👨‍💻 Project Goal
+## 🎯 Project Goal
 
 The goal of this project is to demonstrate a complete machine learning workflow from **raw customer data to a deployed predictive application**.
 
-It can help businesses identify customers who may be at risk of leaving and provide insights that support customer retention strategies.
+The system can help businesses identify customers who may be at risk of leaving and provide insights that support customer retention strategies.
 
 ---
 
