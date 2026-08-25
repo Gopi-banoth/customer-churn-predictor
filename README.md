@@ -377,3 +377,15 @@ The system can help businesses identify customers who may be at risk of leaving 
 ## 📜 License
 
 This project is intended for educational and demonstration purposes.
+# Application Screenshots
+
+## 📸 Streamlit Application
+
+### 1. Customer Churn Prediction
+![Customer Churn Prediction](screenshots/Screenshot%202026-08-25%20165301.png)
+
+### 2. Prediction Result
+![Prediction Result](screenshots/Screenshot%202026-08-25%20165403.png)
+
+### 3. Analytics Dashboard
+![Analytics Dashboard](screenshots/Screenshot%202026-08-25%20165414.png)
